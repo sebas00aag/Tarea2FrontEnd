@@ -18,6 +18,12 @@ import { CalculatorComponent } from './pages/calculator/calculator.component';
 import { GiftComponent } from './pages/gift/gift.component';
 import { GiftListGiftsComponent } from './pages/gift-list-gifts/gift-list-gifts.component';
 import { GiftsComponent } from './pages/gifts/gifts.component';
+import { ProductListFormComponent } from './../app/components/products/product-list-form/product-list-form.component';
+import { ProductComponent } from './pages/product/product.component';
+import { ProductListProductsComponent } from './pages/product-list-products/product-list-products.component';
+import { ProductsComponent } from './pages/products/products.component';
+import { CategoryListFormComponent } from './components/category/category-list-form/category-list-form.component';
+import { CategoryComponent } from './pages/categories/categories.component';
 
 
 export const routes: Routes = [
@@ -166,7 +172,33 @@ export const routes: Routes = [
           name: 'Gifts',
           showInSidebar: true
         }
-      }
+      },
+      {
+        path: 'products',
+        component: ProductsComponent,
+        data: {
+          authorities: [
+            IRoleType.admin,
+            IRoleType.superAdmin,
+            IRoleType.user,
+          ],
+          name: 'Products',
+          showInSidebar: true
+        }
+      },
+      {
+        path: 'category',
+        component: CategoryComponent,
+        data: {
+          authorities: [
+            IRoleType.admin,
+            IRoleType.superAdmin,
+            IRoleType.user,
+          ],
+          name: 'Categories',
+          showInSidebar: true
+        }
+      },
     ],
   },
 ];

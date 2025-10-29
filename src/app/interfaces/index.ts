@@ -121,3 +121,32 @@ export interface IGift {
   updatedAt?: string;
   giftList?: IGiftList;
 }
+
+export interface IProductList {
+  id?: number;
+  name?: string;
+  description?: string;
+}
+
+export interface IProduct {
+  id?: number;
+  name?: string;
+  description?: string;
+  price?: number;
+  cantStock?:number;
+  productList?: IProductList;
+  category?: ICategory;
+}
+
+export interface ICategoryList {
+  id?: number;
+  name?: string;
+  description?: string;
+}
+
+export interface ICategory {
+  id?: number;
+  name?: string;
+  description?: string;
+
+}
